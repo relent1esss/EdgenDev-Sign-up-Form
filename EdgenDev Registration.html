@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        h2 {
+            color: white;
+            text-align: center;
+        }
+        h3 {
+            color: black;
+            text-align: center;
+        }
+        body {  
+            background-color: white;
+        }
+        input[type="submit"] {
+            background-color: white #111;
+            color: black;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 1px 4px black;
+        }
+        input[type="radio"] {
+            margin: 0 5px;
+            cursor: pointer;
+        }
+        body
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center; margin-top: 50px;font-size: smaller;border-radius: 10px;box-shadow: 0 2px 8px black; padding: 20px; width: 300px; margin: auto;background-color: rgb(153, 153, 221);">
+    <img src="https://imgs.search.brave.com/UZlRDZp4Plt0P4BtbAA0dnk_03L0zZZTNEj-NGrOsqc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wdWJs/aWMucm9vdGRhdGEu/Y29tL2ltYWdlcy9i/Ni8xNjc3MTYyMjg0/MDgyLmpwZw" alt="Placeholder Image" style="width: 50%;">
+    <form>
+        <h2>EdgenDev</h2>
+        <h3>Registration Form</h3>
+        <input type="text" placeholder="Enter your name" id="name" name="name">
+        <br></br> 
+        <input type="email" placeholder="Email" id="email" name="email">
+        <br></br>
+        <input type="password" placeholder="Password" id="password" name="password">
+        <br></br>
+        <input type="password" placeholder="Confirm your password" id="confirm-password" name="confirm-password">
+        <br></br>
+        <label for="date">Date of Birth:</label>
+        <br></br>
+        <input type="date" id="date" name="date">
+        <br></br>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">   
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br></br>
+         <input type="submit" value="Reset" onclick="document.getElementById('name').value=''; document.getElementById('email').value=''; document.getElementById('password').value=''; document.getElementById('confirm-password').value=''; document.getElementById('date').value=''; document.getElementById('terms').checked=false; return false;">
+         &nbsp;&nbsp;&nbsp;&nbsp;<input type="submit" value="Submit">
+    </form>
+</body>
+</html>
